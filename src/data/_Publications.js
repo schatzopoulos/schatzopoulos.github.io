@@ -1,5 +1,19 @@
 const publications = [
 	{
+		title: "A Template-Driven Platform for Contextualised Researcher Profiles",
+		authors: "S. Chatzopoulos, P. Koloveas, K. Vichos, D. Diamantis, T. Vergoulis",
+		year: 2026, 
+		venue: "International Conference on Theory and Practice of Digital Libraries (TPDL)",
+		links: {
+			//article: "https://www.nature.com/articles/s41598-026-56107-2"
+			// video:
+			// slides:
+			// code:
+			// data:
+			// demo:
+		}
+	},
+	{
 		title: "Mapping the AI life sciences landscape in Greece: a bibliometric comparison with global patterns",
 		authors: "E. Adamidi, S. Chatzopoulos, A. C Dimopoulos, A. Krithara, A. Nentidis, N. Pechlivanis, F. Psomopoulos, T. Vergoulis, K. Vichos",
 		year: 2026, 
