@@ -1,4 +1,18 @@
 const publications = [
+		{
+		title: "Who Is the Author? Investigating Gender and Geographical Biases in Scholarly Data-to-Text Generation",
+		authors: "L. Draetta, M. Oliverio, W. Belafrites, S. Chatzopoulos, E. Adamidi, T. Vergoulis, M. Baglioni, A. Bardi, P. Manghi, A. Mazzei, R. Damiano",
+		year: 2026, 
+		venue: "Data-Driven Storytelling: Bridging Knowledge Graphs, GenAI, and Narrative (DDS) @ ISWC 2026",
+		links: {
+			//article: "https://www.nature.com/articles/s41598-026-56107-2"
+			// video:
+			// slides:
+			// code:
+			// data:
+			// demo:
+		}
+	},
 	{
 		title: "A Template-Driven Platform for Contextualised Researcher Profiles",
 		authors: "S. Chatzopoulos, P. Koloveas, K. Vichos, D. Diamantis, T. Vergoulis",
