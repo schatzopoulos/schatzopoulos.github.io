@@ -1,5 +1,19 @@
 const publications = [
-		{
+	{
+		title: "BIP! Ranker: A Software Library for Citation-Based Impact Indicators on Large-Scale Graphs.",
+		authors: "I. Kanellos, S. Chatzopoulos, T. Vergoulis",
+		year: 2026, 
+		venue: "Joint Conference on Digital Libraries (JCDL)",
+		links: {
+			article: "https://dl.acm.org/doi/10.1145/3805696.3848489",
+			// video:
+			slides: "https://doi.org/10.5281/zenodo.23420313",
+			code: "https://github.com/athenarc/bip-ranker"
+			// data:
+			// demo:
+		}
+	},
+	{
 		title: "Who Is the Author? Investigating Gender and Geographical Biases in Scholarly Data-to-Text Generation",
 		authors: "L. Draetta, M. Oliverio, W. Belafrites, S. Chatzopoulos, E. Adamidi, T. Vergoulis, M. Baglioni, A. Bardi, P. Manghi, A. Mazzei, R. Damiano",
 		year: 2026, 
